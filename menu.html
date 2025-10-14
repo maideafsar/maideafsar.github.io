@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>foul - World Cuisine Menu</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#d47311",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221910",
+          },
+          fontFamily: {
+            "display": ["Epilogue"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-neutral-800 dark:text-neutral-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-neutral-200 dark:border-neutral-800 px-10 py-4">
+<div class="flex items-center gap-4 text-neutral-900 dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_330)">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_330"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-tighter">foul</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-neutral-600 dark:text-neutral-300">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Menu</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Catering</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary text-white text-sm font-bold leading-normal tracking-wide hover:bg-primary/90 transition-colors">
+<span class="truncate">Order Online</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXLh246KCNw2Ycu6WwHgmHHW_BQGQYCkoqhy_hnkpjaxds9ihykWhKVfPIPOXewA2AwvTfDjUG5wuper3EVznx11TBCOL--ffCotsE3WEtqBU9EMmsW7OmpD1VYkx-asM2Nk_7q8TPIH6Tc6IDPHEHmkFgp7gBLwX-qUzAncVyen5kLpJlj2q5rzhhHd-Tc4UU7pRJOr-wDOZrbv76XQ2hVIa1eEcw8WwP0nKnWuwdhMCY2ofQZsdYFRlgeFF80xhle_nnVbIOag8");'></div>
+</div>
+</header>
+<main class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-10">
+<div class="layout-content-container flex flex-col w-full max-w-7xl">
+<div class="flex flex-wrap justify-between items-center gap-4 p-4">
+<h1 class="text-neutral-900 dark:text-white text-4xl font-bold tracking-tight">Our Menu</h1>
+</div>
+<div class="border-b border-neutral-200 dark:border-neutral-700">
+<nav aria-label="Cuisine categories" class="flex px-4 gap-x-8">
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-neutral-500 dark:text-neutral-400 hover:text-primary hover:border-primary py-4 transition-all duration-300" href="#">
+<span class="text-sm font-bold">Turkish</span>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-neutral-500 dark:text-neutral-400 hover:text-primary hover:border-primary py-4 transition-all duration-300" href="#">
+<span class="text-sm font-bold">Italian</span>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-neutral-500 dark:text-neutral-400 hover:text-primary hover:border-primary py-4 transition-all duration-300" href="#">
+<span class="text-sm font-bold">Japanese</span>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-neutral-500 dark:text-neutral-400 hover:text-primary hover:border-primary py-4 transition-all duration-300" href="#">
+<span class="text-sm font-bold">Mexican</span>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-neutral-500 dark:text-neutral-400 hover:text-primary hover:border-primary py-4 transition-all duration-300" href="#">
+<span class="text-sm font-bold">French</span>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-primary text-primary py-4 transition-all duration-300" href="#">
+<span class="text-sm font-bold">All</span>
+</a>
+</nav>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 p-4">
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="Turkish Delight" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVlbb50ucRTybO_GjPiLEm86Fz9uIJHxz436EHM-NY4g9XcBWDr5GznRGYOryLFu-ggVN0K2_37M29RxfwRHJj3F0Zibl23h1eXrKdQGEJZgieHZHTpqUvPil8V6SAo84CAZiSKMy9Vzmypmf1sw8zC-wJ5h98_9nISpaXXqRaCVTh2JCZFGJwafN9Qy_WNYqTf6uXyx8TDdvHVn27b8m6GnfEuOIgUJPnMebVWqs5DHOdJwvHjYm6Uou-KI6eYzIDkH6IE6HwIbs"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">Turkish Delight</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Turkey</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">A traditional confection of starch and sugar, often flavored with rosewater or lemon.</p>
+<p class="text-base font-bold text-primary mt-2">$8.50</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="Italian Pasta" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiICmErMckGgpa-oupG9x97i1nndXMzvwI2_0mGR4E5l21ts4_QZKEzN64mawWYjOyJbWXr0lY1QRqW4mjHlZDpZgtMrao9AurBh9gPtY8qa-j5JuHIgGgEtlD_QK7qg1Ra3asDKGosQHrCOt0PcETsJg_-38cU8i_bH7QHsu0dz6bR6KQYJdbMcFhOpOrTJT5F_FKJHwvinRhbw5nwdFMeYR29MmIGv-1OwfM66gM__0JcvT3ITc-yOcq4eikb8HTuGJfHQ9LnDo"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">Italian Pasta</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Italy</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">Classic spaghetti with a rich, house-made tomato and basil sauce.</p>
+<p class="text-base font-bold text-primary mt-2">$14.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="Japanese Sushi" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdX9ao2emVkW8cdu-MsW4786raIbc3NkeKbtr5EMJ2k0OaQRNjdXZ3icVLRux1Y7_i4jywF9iNio3jJyRKnPEkVoedwY-id3GQ0g8JuItCXnFWnXJ9q1vpdz739DHSq2H9N4BsHFUV_-0R6cJViUcPZk5ciNBOmR8VtpgThGrL9MXCAISVMjTbRO9H4pvAtng_qx5_QLXxjJsdlUHW6g8hup6fdgUhumveLGZCwLaM6DqvNA1NetRyO_a2QK83IARn_xEfMYwHMUc"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">Japanese Sushi</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Japan</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">Assortment of fresh nigiri and maki rolls with soy sauce and wasabi.</p>
+<p class="text-base font-bold text-primary mt-2">$22.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="Mexican Tacos" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoAW0UYdAKo9oPYGdYBQG9higroxjSygMgW01HU8bCfmX4El7aMgBFnY9hoPIPTFMn3DTXJPoNlsf4B56MHFjUfz4XaFOm92dSLdyr2AYI6mdmg2X1L2caweOtbVAOve9YIli1wW3ArAatxVpT6S8h9CvHpB6Qx-ACaho5en_xqBZj6CGAGEoOkSv7Ltp57UYAgnLF2XfLy5Ts71qmFBcSSWgpBaxSxRG7PX6Q5XdzkBpqYFzK2ATuEM5MX8T7iYLjzxHjgmeA7-Y"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">Mexican Tacos</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Mexico</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">Three corn tortillas with seasoned grilled steak, onion, and cilantro.</p>
+<p class="text-base font-bold text-primary mt-2">$12.50</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="French Croissant" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-g2l19BbrrfFgjiZ7zq5lSMg69NuY54mAnkOiLSuoIqqDvTqr8I8sRPiem6JYKoEzMziZJlq8aoDQ8hjfIxVEAYTj9LfmLM-TVEZxPp2gLPE2ftJUB-9SlUsVo8aPMTbt9hFSU6vw1_32izESk4RQ1lwZGOdRwUSchZ-mg7xZg0Vt9tqMcmKtM2tuPZOcLK1WzfNVO-Cm26pnxJizOZpJu1zXHkQO8GtORnI8nj6F7K_TeGxqVI1TqoA93ccji01JirWecNxMPLA"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">French Croissant</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">France</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">A buttery, flaky, viennoiserie pastry, perfect for breakfast or a light snack.</p>
+<p class="text-base font-bold text-primary mt-2">$5.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="Turkish Baklava" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVkf44oXrTftX62ViXkMKjz1oKRfWJSl6_PMu2LmVQWS9yXfb4wlZ1Ff9bPEM47w0nvNEBk_wx2qaiWjwgiBwhGS4PpW_qtgQyiLZlkaaVJXKjQu__2_o887azqi70Nnr8Wkdmjk3oVIiNgVB-yekgJfVZe59-lvwHnKyzVGgsGPBmoMmdKHIGcL1oSs6I7RBSLuNfZS4suQJLd3tLdKBIRRmiClyZDpbeMQhVkTM_0pD8yiZCOZDwx6Q1LqzzQKG5UU_ObykmdDw"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">Turkish Baklava</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Turkey</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">Sweet layers of phyllo dough filled with chopped nuts and sweetened with syrup.</p>
+<p class="text-base font-bold text-primary mt-2">$9.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="Italian Risotto" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwsGijHSvp3MQAaJGPHoE5Nn3RjCj5LLcSjRjaqER-deRAXgbpKn7BNHF2lP3WProRvSf869jQratAGLgVkJ9Vx04EjT1_lfM5BAN-Kza74Nc1fY9EXGwvHYhj7zVQVVM4ZGotJ6CX9Zsb_L9aHKBxynZcUanpi1El-xWOnv9BALtYI8Nb0-23dNsQvJ0Sk-Giagq-OOFi5mBF9_KOzlZ9tzXuD9t2za60ZpzPpimFNLn-UNlg3u00CPaUMN9kMk__zBzfO9MR3Io"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">Italian Risotto</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Italy</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">Creamy Arborio rice cooked with mushrooms and Parmesan cheese.</p>
+<p class="text-base font-bold text-primary mt-2">$16.50</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="Japanese Ramen" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB2_hR62_eTLoYEhUx5K2IpxpT3nkqihsa9U8lKT3VIK8wZ9CyhFHa73bGVPBjICxLedZItrzs1TDXsu6HEGPHJsTVVj3UjZqCv0XYKkNf76w-smcRLRIzERN3IVC27WWF9EEq8tCUPNpxMDDmgoeXU_Xly4tPrycaPYHDN0afSoOzfUqE1Ik-apqUyJ4XSbFsjb4j_zncl50VEL_V1neSOzqxMd9fYMPMIz5eGkp5xHImGWhel02iq0dTZR9K6D71m6cFzXqg_eo"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">Japanese Ramen</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Japan</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">Rich pork broth with noodles, chashu pork, egg, and green onions.</p>
+<p class="text-base font-bold text-primary mt-2">$15.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="Mexican Enchiladas" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaT8zgWhPhPS7YKExHG2ChSeDPn_EEQh6StaJQpDamRWiujUE1XhwwIVgD2wcDgNgHu6ScOo0m7txnbsFIQBbHMEfVy80eTiaN5Nd39SNd6NV5fbTp8Ff3pFfmWiUhlYR2TrOqjqPi4a0un375sY0xf73s9totCP42rMnT7fSdjVkuIasI3ZDnEch0rUH-snBMTATsjOY9M22--CZLl9qqu-5otq6ODaDyMa8kV3LoYJFc6u_AzDISIKnL36kMHoHIoB7ipdBvOCM"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">Mexican Enchiladas</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Mexico</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">Corn tortillas rolled around a filling and covered with a savory sauce.</p>
+<p class="text-base font-bold text-primary mt-2">$13.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<div class="relative w-full aspect-square">
+<img alt="French Crème Brûlée" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhsGlajTCV9u0DS1wB8u1ewqd0F6tJpNDTF4bomLRcMX18A_2Er_GsRIx3Y564QxTH4ND__zXhuel55DGBLUqXjmmWFqqkOgZ-Q_ePfrl3Rpr3n-p140jdQ5WVsr9d6e2xcSsxPGrNxZmULA_bvRoegYF6UYyhBNe66nMSJHMu2BH0hdz7g0rBwhTxCjc2FXZAFWJ1WLnA1i3N1D3L503A_jyc0aPmKgNGLNp9Ef5D9QBCqvwOyWhti9KxUMis7iJRknZKvz3FYwo"/>
+</div>
+<div class="flex flex-col">
+<h3 class="text-base font-bold text-neutral-900 dark:text-white">French Crème Brûlée</h3>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">France</p>
+<p class="text-sm text-neutral-600 dark:text-neutral-300 mt-2">Rich custard base topped with a layer of hardened caramelized sugar.</p>
+<p class="text-base font-bold text-primary mt-2">$9.50</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

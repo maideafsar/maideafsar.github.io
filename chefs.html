@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>foul - Our Chefs</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Epilogue:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d47311",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Epilogue"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .group:hover .group-hover\:block {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181411] dark:text-background-light">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-primary/20 dark:border-primary/30 px-10 py-4">
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_330)">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_330">
+<rect fill="white" height="48" width="48"></rect>
+</clipPath>
+</defs>
+</svg>
+</div>
+<h2 class="text-2xl font-bold tracking-[-0.015em]">foul</h2>
+</div>
+<div class="flex flex-1 justify-end items-center gap-6">
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Menu</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Our Story</a>
+<a class="text-sm font-bold text-primary" href="#">Our Chefs</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Reservations</a>
+</nav>
+<button class="flex min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Order Online</span>
+</button>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-6xl w-full">
+<div class="text-center mb-12">
+<h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Our Culinary Artisans</h1>
+<p class="mt-4 max-w-2xl mx-auto text-lg text-[#181411]/70 dark:text-background-light/70">
+                            Meet the culinary artists behind our world-class cuisine. Each chef brings a unique perspective and expertise, ensuring an unforgettable dining experience.
+                        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12">
+<div class="group flex flex-col items-center text-center">
+<div class="relative w-full aspect-square rounded-full overflow-hidden mb-4 shadow-lg">
+<img alt="Chef Isabella Rossi" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCicLLWxZaHDODd40kCBQVGw9hsbbKHRZvax6Gaq1-X4o9BMn5PWgktIhgQlhSQND3p1dpkuDh3uHB_wt-udSeGuQ7nyNn2XUTrMK7LO40e6Jdh06cLuQcdF7h8eO5WYLXC-NIbEzcP7pbiRRzxpYqDzS7BaJcq0ATxikiGp7NtBHSaIbvAmre5BPP4O08CVASmixQGJ2OE53cSOYNMqJp0m9n3c-jLZ_UX8PLl9Tmrnlq2LuOyV0idYt54J43Mt0UGY3rmuPlKXoo"/>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<h3 class="text-xl font-bold">Chef Isabella Rossi</h3>
+<p class="text-primary font-medium mt-1">Italian Cuisine</p>
+<p class="mt-2 text-sm text-[#181411]/70 dark:text-background-light/70">With 15+ years in Michelin-starred kitchens, Isabella brings authentic Italian flavors to your table.</p>
+</div>
+<div class="group flex flex-col items-center text-center">
+<div class="relative w-full aspect-square rounded-full overflow-hidden mb-4 shadow-lg">
+<img alt="Chef Kenji Tanaka" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc3GKXFN37rbjr_QJh7OBcGdF7YHpnjHke39LYYS5eztNdV2aaiZrNNYcTHzrAj8u2GXQ3yXTyo_o9t820sER9z6BbsRBA-lVaoD6D-uqlwGMHY48ZSTqaTJR7y__eCKRvEfUcqgil-R6bIxI3O3iaNq8CP_jgSWOZ3v_tzX5cWSsqCeWGGJXVb78plnsXAHroaIX3GESnNPkENj8Ocnx7BMUS-edZQ8UzjeBJAiQgRCnrJo3M3rWmHvcP4VO4QsqlCEX1ohoOpNI"/>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<h3 class="text-xl font-bold">Chef Kenji Tanaka</h3>
+<p class="text-primary font-medium mt-1">Japanese Cuisine</p>
+<p class="mt-2 text-sm text-[#181411]/70 dark:text-background-light/70">Kenji's mastery of traditional Japanese techniques and innovative flair creates a harmonious blend of flavors.</p>
+</div>
+<div class="group flex flex-col items-center text-center">
+<div class="relative w-full aspect-square rounded-full overflow-hidden mb-4 shadow-lg">
+<img alt="Chef Anya Petrova" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABNcWRwR3YMwJ7c8T0EmJ73h73_QNS4XnO27zEWWtLF5AIk0BJjJ2aLmRctr3B4URC8pRDTgwcWsJ_OwCmdGq89ETs_xQxC1HYJTlDODBqlD3nh_f-0UFU4STej64bTJxtEoQV6zZVc5760hD90HJPfvUCH2KaPGxIqrWQm_7UXqn5QiB8X3IUiayx8dnJQ8NjKD5DGjtK5hUaHz4luk4E39yOMGXBewC0FhNAyE4tF0fRx_cxifJrgwuyaGk__qVy_TuiVdb6bhw"/>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<h3 class="text-xl font-bold">Chef Anya Petrova</h3>
+<p class="text-primary font-medium mt-1">Russian Cuisine</p>
+<p class="mt-2 text-sm text-[#181411]/70 dark:text-background-light/70">Anya's passion for Russian culinary heritage and modern twists results in a delightful fusion of tastes.</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

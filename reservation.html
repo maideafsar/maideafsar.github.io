@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>foul - Reserve a Table</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d47311",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "text-light": "#181411",
+                        "text-dark": "#f8f7f6",
+                        "subtle-light": "#e6e0db",
+                        "subtle-dark": "#3a2d21",
+                        "placeholder-light": "#897561",
+                        "placeholder-dark": "#a38b73",
+                    },
+                    fontFamily: {
+                        "display": ["Epilogue", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Epilogue', sans-serif;
+        }
+        .form-input:focus {
+            outline: 2px solid transparent;
+            outline-offset: 2px;
+            box-shadow: 0 0 0 2px #d47311;
+        }
+        .form-input.invalid {
+             border-color: #ef4444;
+        }
+       .form-input.invalid:focus {
+            box-shadow: 0 0 0 2px #ef4444;
+       }
+       .error-message {
+            display: none;
+            color: #ef4444;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+       }
+       .form-input.invalid + .error-message {
+            display: block;
+       }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-subtle-light dark:border-subtle-dark">
+<nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<svg class="h-6 w-6 text-text-light dark:text-text-dark" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_6_330)"><path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path></g><defs><clipPath id="clip0_6_330"><rect fill="white" height="48" width="48"></rect></clipPath></defs></svg>
+<h1 class="text-2xl font-bold text-text-light dark:text-text-dark">foul</h1>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Menu</a>
+<a class="text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">About</a>
+<a class="text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<a class="hidden md:inline-block bg-primary text-white font-bold py-2 px-6 rounded-lg hover:bg-primary/90 transition-colors" href="#reservation-form">
+                    Reserve
+                </a>
+<button class="md:hidden p-2">
+<svg class="h-6 w-6 text-text-light dark:text-text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</nav>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="max-w-md w-full space-y-8 bg-background-light dark:bg-background-dark p-10 rounded-xl shadow-lg dark:shadow-2xl dark:shadow-primary/10" id="reservation-form">
+<div>
+<h2 class="mt-6 text-center text-3xl font-extrabold text-text-light dark:text-text-dark">
+                        Reserve a Table
+                    </h2>
+<p class="mt-2 text-center text-sm text-placeholder-light dark:text-placeholder-dark">
+                        Experience world cuisine like never before.
+                    </p>
+</div>
+<form action="#" class="mt-8 space-y-6" method="POST" onsubmit="return validateForm()">
+<div class="rounded-md shadow-sm -space-y-px">
+<div>
+<label class="sr-only" for="name">Name</label>
+<input class="form-input appearance-none rounded-none relative block w-full px-3 py-4 border border-subtle-light dark:border-subtle-dark placeholder-placeholder-light dark:placeholder-placeholder-dark text-text-light dark:text-text-dark bg-transparent rounded-t-lg focus:z-10 sm:text-sm" id="name" name="name" placeholder="Name" required="" type="text"/>
+<p class="error-message" id="name-error">Name is required.</p>
+</div>
+<div>
+<label class="sr-only" for="email">Email address</label>
+<input autocomplete="email" class="form-input appearance-none rounded-none relative block w-full px-3 py-4 border border-subtle-light dark:border-subtle-dark placeholder-placeholder-light dark:placeholder-placeholder-dark text-text-light dark:text-text-dark bg-transparent focus:z-10 sm:text-sm" id="email" name="email" placeholder="Email address" required="" type="email"/>
+<p class="error-message" id="email-error">A valid email is required.</p>
+</div>
+<div>
+<label class="sr-only" for="phone">Phone Number</label>
+<input autocomplete="tel" class="form-input appearance-none rounded-none relative block w-full px-3 py-4 border border-subtle-light dark:border-subtle-dark placeholder-placeholder-light dark:placeholder-placeholder-dark text-text-light dark:text-text-dark bg-transparent focus:z-10 sm:text-sm" id="phone" name="phone" placeholder="Phone Number" required="" type="tel"/>
+<p class="error-message" id="phone-error">Phone number is required.</p>
+</div>
+<div class="flex -mx-1.5">
+<div class="w-1/2 px-1.5">
+<label class="sr-only" for="date">Date</label>
+<input class="form-input appearance-none rounded-none relative block w-full px-3 py-4 border border-subtle-light dark:border-subtle-dark placeholder-placeholder-light dark:placeholder-placeholder-dark text-text-light dark:text-text-dark bg-transparent focus:z-10 sm:text-sm" id="date" name="date" placeholder="Date" required="" type="date"/>
+<p class="error-message" id="date-error">Date is required.</p>
+</div>
+<div class="w-1/2 px-1.5">
+<label class="sr-only" for="time">Time</label>
+<input class="form-input appearance-none rounded-none relative block w-full px-3 py-4 border border-subtle-light dark:border-subtle-dark placeholder-placeholder-light dark:placeholder-placeholder-dark text-text-light dark:text-text-dark bg-transparent rounded-b-lg focus:z-10 sm:text-sm" id="time" name="time" placeholder="Time" required="" type="time"/>
+<p class="error-message" id="time-error">Time is required.</p>
+</div>
+</div>
+</div>
+<div>
+<button class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-bold rounded-lg text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:focus:ring-offset-background-dark transition-all duration-300 ease-in-out" type="submit">
+                            Submit Reservation
+                        </button>
+</div>
+</form>
+</div>
+</main>
+</div>
+<script>
+        function validateForm() {
+            let isValid = true;
+            const fields = ['name', 'email', 'phone', 'date', 'time'];
+            fields.forEach(field => {
+                const input = document.getElementById(field);
+                const error = document.getElementById(field + '-error');
+                if (!input.value.trim()) {
+                    input.classList.add('invalid');
+                    error.style.display = 'block';
+                    isValid = false;
+                } else {
+                    input.classList.remove('invalid');
+                    error.style.display = 'none';
+                }
+                // Special check for email
+                if(field === 'email' && input.value.trim() && !/^\S+@\S+\.\S+$/.test(input.value)) {
+                    input.classList.add('invalid');
+                    error.textContent = 'Please enter a valid email address.';
+                    error.style.display = 'block';
+                    isValid = false;
+                }
+            });
+            if(isValid) {
+              alert('Reservation submitted successfully!');
+            }
+            return isValid;
+        }
+        // Add real-time validation feedback
+        document.querySelectorAll('.form-input').forEach(input => {
+            input.addEventListener('input', () => {
+                const field = input.id;
+                const error = document.getElementById(field + '-error');
+                if(input.value.trim()) {
+                    input.classList.remove('invalid');
+                    error.style.display = 'none';
+                }
+            });
+        });
+    </script>
+
+</body></html>

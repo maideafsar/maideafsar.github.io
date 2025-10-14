@@ -1,74 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Simple Shopping Website</title>
-	<link rel="stylesheet" href="style.css">
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>foul - World Cuisine Cafe</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Epilogue:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d47311",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Epilogue"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+        }
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
 </head>
-<body>
-	<header>
-		<h1>Red & Pink Shop</h1>
-	</header>
-	<section class="products">
-		<div class="product" data-name="Red Dress" data-price="49.99">
-			<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80" alt="Red Dress">
-			<h3>Red Dress</h3>
-			<p>Beautiful red dress for any occasion.</p>
-			<p><strong>$49.99</strong></p>
-			<button class="add-to-cart">Add to Cart</button>
-		</div>
-		<div class="product" data-name="Pink Shoes" data-price="29.99">
-			<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Pink Shoes">
-			<h3>Pink Shoes</h3>
-			<p>Trendy pink shoes for your style.</p>
-			<p><strong>$29.99</strong></p>
-			<button class="add-to-cart">Add to Cart</button>
-		</div>
-		<div class="product" data-name="Red Bag" data-price="39.99">
-			<img src="https://images.unsplash.com/photo-1526178613658-3f1622045557?auto=format&fit=crop&w=400&q=80" alt="Red Bag">
-			<h3>Red Bag</h3>
-			<p>Stylish red bag to complete your look.</p>
-			<p><strong>$39.99</strong></p>
-			<button class="add-to-cart">Add to Cart</button>
-		</div>
-		<div class="product" data-name="Pink Scarf" data-price="19.99">
-			<img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Pink Scarf">
-			<h3>Pink Scarf</h3>
-			<p>Soft pink scarf for chilly days.</p>
-			<p><strong>$19.99</strong></p>
-			<button class="add-to-cart">Add to Cart</button>
-		</div>
-	</section>
-	<section class="cart">
-		<h2>Your Cart</h2>
-		<ul id="cart-items"></ul>
-		<div class="cart-total">Total: $<span id="cart-total">0.00</span></div>
-	</section>
-	<script>
-		const cart = [];
-		const cartItems = document.getElementById('cart-items');
-		const cartTotal = document.getElementById('cart-total');
-		document.querySelectorAll('.add-to-cart').forEach(btn => {
-			btn.addEventListener('click', function() {
-				const product = this.closest('.product');
-				const name = product.getAttribute('data-name');
-				const price = parseFloat(product.getAttribute('data-price'));
-				cart.push({ name, price });
-				renderCart();
-			});
-		});
-		function renderCart() {
-			cartItems.innerHTML = '';
-			let total = 0;
-			cart.forEach(item => {
-				const li = document.createElement('li');
-				li.textContent = `${item.name} - $${item.price.toFixed(2)}`;
-				cartItems.appendChild(li);
-				total += item.price;
-			});
-			cartTotal.textContent = total.toFixed(2);
-		}
-	</script>
-</body>
-</html>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative min-h-screen w-full flex flex-col">
+<header class="w-full px-6 sm:px-10 py-4 flex items-center justify-between z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm sticky top-0">
+<a class="flex items-center gap-3" href="#">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_330)">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_330">
+<rect fill="white" height="48" width="48"></rect>
+</clipPath>
+</defs>
+</svg>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 dark:text-gray-50">foul</h2>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Menu</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Our Chefs</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Reservation</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="md:hidden p-2 rounded-full hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="flex-grow flex items-center justify-center">
+<div class="w-full h-full absolute inset-0 bg-cover bg-center" style='background-image: linear-gradient(to bottom, rgba(34, 25, 16, 0.3) 0%, rgba(34, 25, 16, 0.7) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBoonuD-z4eqg6ZGTtYfI6YUnrdfFWimIMIPFJy8lQjMzdfkrQAQhFLlBjwX5w9dZ7Bk8t4cHiXT65bhRC1LsuGZZWO0bt2OhUsPrBCtYIGPiWaaBdK5CBsOQckAULyt3XJXqqqimei7_yijE4FVGUZGlgbR4Rk-JEHSy_CncVSidPYXxDP7EhX7sF-gSi_nVmLcLRXhYt87sHfyBZoUeMBegJmp7-oa3oHIDHX_2bj_JTYA_z0EDCh3nRcUXtprgr2_9IeHExl3Ys");'></div>
+<div class="relative z-10 flex flex-col items-center justify-center text-center p-8 max-w-4xl mx-auto">
+<h1 class="text-white text-4xl md:text-6xl font-black leading-tight tracking-tight mb-8">
+                    Hoş geldiniz! İstediğiniz dünya mutfağı lezzetini, dünyanın çeşitli yerlerinden gelen şeflerimizle yiyebilirsiniz.
+                </h1>
+<a class="bg-primary text-white font-bold py-3 px-8 rounded-lg text-base shadow-lg hover:bg-opacity-90 transition-all transform hover:scale-105" href="#">
+                    Make a Reservation
+                </a>
+</div>
+</main>
+</div>
+
+</body></html>
